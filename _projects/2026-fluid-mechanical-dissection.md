@@ -17,8 +17,13 @@ image: /assets/images/fixed-jet-carburettor-solex-type.png
     </iframe>
   </div>
   <div class="video-placeholder">
-    <!-- Replace this placeholder with a YouTube embed for the second video. -->
-    <p>Video 2</p>
+    <iframe
+      src="https://www.youtube.com/embed/rBWH9Ywqpuw"
+      title="Mechanical dissection video 2"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
   </div>
 </div>
 
