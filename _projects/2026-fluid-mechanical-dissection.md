@@ -7,8 +7,13 @@ technologies: []
 
 <div class="video-grid" aria-label="Mechanical dissection videos">
   <div class="video-placeholder">
-    <!-- Replace this placeholder with a YouTube embed for the first video. -->
-    <p>Video 1</p>
+    <iframe
+      src="https://www.youtube.com/embed/Z_LeZsGc5Gk"
+      title="Mechanical dissection video 1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
   </div>
   <div class="video-placeholder">
     <!-- Replace this placeholder with a YouTube embed for the second video. -->
