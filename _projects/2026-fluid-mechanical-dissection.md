@@ -24,4 +24,4 @@ image: /assets/images/fixed-jet-carburettor-solex-type.png
 
 ## Video Summary
 
-Add a summary here describing both videos and the work completed during the mechanical dissection. Include the device examined, the disassembly process, key observations, and the main conclusions.
+In this project, myself and a group of my peers dissected a weed waker in our Fluid Machines class. In the first video, we go into detail about many of the fluid mechanical components that allow a weed wacker to funciton. In the second video, we go through the dissection process itself. I specifically go into detail about how the carburetor functions and how it contributes to the operation of the weed wacker. I also introduce many of the components we talk about in our video.   
