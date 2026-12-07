@@ -3,6 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: Dissassembling a weedwacker 
 technologies: []
+image: /assets/images/fixed-jet-carburettor-solex-type.png
 ---
 
 <div class="video-grid" aria-label="Mechanical dissection videos">
