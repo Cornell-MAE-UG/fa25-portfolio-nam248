@@ -64,7 +64,16 @@ $$
 \end{aligned}
 $$
 
-2. **Finite element analysis (FEA):** Add the base design's maximum normal stress (anywhere) and load-point deflection.
+2. **Finite element analysis (FEA):**
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start;">
+  <figure style="margin: 0;">
+    <img src="{{ '/assets/images/Max_Normal_Stress_Base_Design.png' | relative_url }}" alt="Maximum normal stress in the baseline torque wrench design" style="width: 100%; height: auto; display: block;">
+  </figure>
+  <figure style="margin: 0;">
+    <img src="{{ '/assets/images/Base_Design_Total_Deflection.png' | relative_url }}" alt="Total deflection in the baseline torque wrench design" style="width: 100%; height: auto; display: block;">
+  </figure>
+</div>
 
 ### 5.1.2 Questions
 
