@@ -66,16 +66,18 @@ $$
 
 2. **Finite element analysis (FEA):**
 
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; width: calc(100vw - 32px); max-width: 1400px; margin-left: 50%; transform: translateX(-50%);">
-  <figure style="margin: 0;">
-    <img src="{{ '/assets/images/Max_Normal_Stress_Base_Design.png' | relative_url }}" alt="Maximum normal stress in the baseline torque wrench design" style="width: 100%; height: auto; display: block;">
+<div style="display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; width: calc(100vw - 32px); max-width: 1400px; margin: 20px 0 20px 50%; transform: translateX(-50%);">
+  <figure style="margin: 0; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);">
+    <img src="{{ '/assets/images/Max_Normal_Stress_Base_Design.png' | relative_url }}" alt="Maximum normal stress in the baseline torque wrench design" style="width: 100%; height: auto; display: block; border-radius: 4px;">
   </figure>
-  <figure style="margin: 0;">
-    <img src="{{ '/assets/images/Base_Design_Total_Deflection.png' | relative_url }}" alt="Total deflection in the baseline torque wrench design" style="width: 100%; height: auto; display: block;">
+  <figure style="margin: 0; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);">
+    <img src="{{ '/assets/images/Base_Design_Total_Deflection.png' | relative_url }}" alt="Total deflection in the baseline torque wrench design" style="width: 100%; height: auto; display: block; border-radius: 4px;">
   </figure>
 </div>
 
-From the FEA done in ANSYS, we can see that the 
+From the FEA performed in ANSYS, the maximum normal stress near the $\frac{3}{8}\,\mathrm{in}$ drive is
+$33{,}551\ \mathrm{psi}$, and the maximum deflection at the end of the torque wrench is
+$0.4667\ \mathrm{in}$.
 
 ### 5.1.2 Questions
 
