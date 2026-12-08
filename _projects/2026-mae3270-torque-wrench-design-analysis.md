@@ -51,7 +51,7 @@ $$
 \end{aligned}
 $$
 
-**Load-Point Deflection ($\delta$):** Modeling the handle as an Euler-Bernoulli cantilever beam with a tip load $P = M/L$,
+**Load-Point Deflection ($\delta$):** Modeling the handle as a cantilever beam with a tip load $P = M/L$,
 
 $$
 \begin{aligned}
