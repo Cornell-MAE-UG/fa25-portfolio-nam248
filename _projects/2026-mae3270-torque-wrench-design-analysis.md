@@ -82,6 +82,10 @@ $0.4667\ \mathrm{in}$.
 ### 5.1.2 Questions
 
 1. How do the maximum normal stresses from the FEA and hand calculations compare? If they differ significantly, why?
+
+From the FEA, we can see that the results are fairly validating as the values are similar to the hand-calculations. 
+
+
 2. How do the displacements from the FEA and hand calculations compare? If they differ, why?
 
 ## 5.2 Your Design
