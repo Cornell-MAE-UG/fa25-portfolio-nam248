@@ -7,13 +7,23 @@ title: MAE 3270 - Torque Wrench Design and Analysis
 
 ![Baseline torque wrench design schematic]({{ "/assets/images/torque-wrench-baseline-schematic.png" | relative_url }}){: style="display: block; margin: 0 auto; width: 100%; max-width: 700px;"}
 
-The baseline torque wrench handle is modeled as a uniform rectangular cantilever beam of length $L$, thickness $b$, and width $h$, subjected to a rated torque of $M = 600\text{ in-lbf}$ (equivalent to a lateral force $P = M/L = 37.5\text{ lbf}$ applied at the load point)
+The baseline torque wrench handle is modeled as a uniform rectangular cantilever beam of length $L$, thickness $b$, and width $h$, subjected to a rated torque of $M = 600\ \mathrm{in\mbox{-}lbf}$ (equivalent to a lateral force $P = M/L = 37.5\ \mathrm{lbf}$ applied at the load point).
 
+The material is M42 tool steel, with
+
+$$
+\begin{aligned}
+L &= 16.0\ \mathrm{in}, &
+h &= 0.45\ \mathrm{in}, &
+b &= 0.50\ \mathrm{in}, &
+E &= 32 \times 10^6\ \mathrm{psi}.
+\end{aligned}
+$$
 
 
 ### 5.1.1 Results
 
-1. **Hand calculations:** Add the base design's maximum normal stress (anywhere) and load-point deflection.
+1. **Hand calculations:** 
 
 To calculate the base design's maximum normal stress, we must find the normal stress at the clamped end of the torque wrench. We can use beam theory, the material, and the dimensions of the torque wrench to calculate this.
 
