@@ -15,14 +15,44 @@ The baseline torque wrench handle is modeled as a uniform rectangular cantilever
 
 1. **Hand calculations:** Add the base design's maximum normal stress (anywhere) and load-point deflection.
 
-To calculate the base design's max normmal stress, we must find the normal stress right at the clamped end of the torque wrench. We can use beam theory, the material, and the dimensions of the torque wrench to calculate this. 
+To calculate the base design's maximum normal stress, we must find the normal stress at the clamped end of the torque wrench. We can use beam theory, the material, and the dimensions of the torque wrench to calculate this.
 
+The rectangular cross-section's second moment of area is
 
 $$
-I = \frac{b h^3}{12} = \frac{(0.50\text{ in})(0.45\text{ in})^3}{12} = 3.797 \times 10^{-3}\text{ in}^4
+\begin{aligned}
+I &= \frac{b h^3}{12} \\
+  &= \frac{(0.50\ \mathrm{in})(0.45\ \mathrm{in})^3}{12} \\
+  &= 3.797 \times 10^{-3}\ \mathrm{in^4}.
+\end{aligned}
 $$
 
+**Maximum Normal Stress ($\sigma_{\max}$):** The maximum normal bending stress occurs at the outer fibers ($y = \pm h/2$) at the fixed root of the handle ($x = 0$):
 
+$$
+\begin{aligned}
+\sigma_{\max}
+&= \frac{M(h/2)}{I}
+ = \frac{6M}{b h^2} \\
+&= \frac{6(600\ \mathrm{in\mbox{-}lbf})}
+        {(0.50\ \mathrm{in})(0.45\ \mathrm{in})^2} \\
+&= 35{,}556\ \mathrm{psi}
+ \approx \mathbf{35.56\ \mathrm{ksi}}.
+\end{aligned}
+$$
+
+**Load-Point Deflection ($\delta$):** Modeling the handle as an Euler-Bernoulli cantilever beam with a tip load $P = M/L$,
+
+$$
+\begin{aligned}
+\delta
+&= \frac{P L^3}{3EI}
+ = \frac{M L^2}{3EI} \\
+&= \frac{(600\ \mathrm{in\mbox{-}lbf})(16.0\ \mathrm{in})^2}
+        {3(32 \times 10^6\ \mathrm{psi})(3.797 \times 10^{-3}\ \mathrm{in^4})} \\
+&= \mathbf{0.421\ \mathrm{in}}.
+\end{aligned}
+$$
 
 2. **Finite element analysis (FEA):** Add the base design's maximum normal stress (anywhere) and load-point deflection.
 
