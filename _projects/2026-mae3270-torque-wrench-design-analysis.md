@@ -66,7 +66,7 @@ $$
 
 2. **Finite element analysis (FEA):**
 
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start;">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; width: calc(100vw - 32px); max-width: 1400px; margin-left: 50%; transform: translateX(-50%);">
   <figure style="margin: 0;">
     <img src="{{ '/assets/images/Max_Normal_Stress_Base_Design.png' | relative_url }}" alt="Maximum normal stress in the baseline torque wrench design" style="width: 100%; height: auto; display: block;">
   </figure>
