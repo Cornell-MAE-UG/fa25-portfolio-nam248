@@ -66,7 +66,7 @@ $$
 
 2. **Finite element analysis (FEA):**
 
-<div style="display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; width: calc(100vw - 32px); max-width: 1400px; margin: 20px 0 20px 50%; transform: translateX(-50%);">
+<div style="display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; width: 100%; max-width: 800px; margin: 20px auto;">
   <figure style="margin: 0; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);">
     <img src="{{ '/assets/images/Max_Normal_Stress_Base_Design.png' | relative_url }}" alt="Maximum normal stress in the baseline torque wrench design" style="width: 100%; height: auto; display: block; border-radius: 4px;">
   </figure>
@@ -75,18 +75,18 @@ $$
   </figure>
 </div>
 
-From the FEA performed in ANSYS, the maximum normal stress near the $\frac{3}{8}\,\mathrm{in}$ drive is
-$33{,}551\ \mathrm{psi}$, and the maximum deflection at the end of the torque wrench is
+From the FEA performed in ANSYS, the maximum normal stress on the handle near the $\frac{3}{8}\,\mathrm{in}$ drive is $33{,}551\ \mathrm{psi}$, and the maximum deflection at the end of the torque wrench is
 $0.4667\ \mathrm{in}$.
 
 ### 5.1.2 Questions
 
 1. How do the maximum normal stresses from the FEA and hand calculations compare? If they differ significantly, why?
 
-From the FEA, we can see that the results are fairly validating as the values are similar to the hand-calculations. 
-
+The hand calculation gives a maximum normal stress of $35{,}556\ \mathrm{psi}$, compared with $33{,}551\ \mathrm{psi}$ from the ANSYS result near the drive. The values are reasonably close, with the hand calculation slightly higher. Some difference is expected because the hand calculation idealizes the handle as a uniform cantilever, while the FEA model includes the actual geometry, fillets, and applied boundary conditions.
 
 2. How do the displacements from the FEA and hand calculations compare? If they differ, why?
+
+The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, while ANSYS reports a maximum total deflection of $0.4667\ \mathrm{in}$. The FEA result is about 11% higher. This difference may come from the idealized beam assumptions and the details of the model's geometry, boundary conditions, and mesh. A mesh-convergence study would help determine whether the FEA result is sufficiently resolved.
 
 ## 5.2 Your Design
 
