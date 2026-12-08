@@ -75,6 +75,8 @@ $$
   </figure>
 </div>
 
+From the FEA done in ANSYS, we can see that the 
+
 ### 5.1.2 Questions
 
 1. How do the maximum normal stresses from the FEA and hand calculations compare? If they differ significantly, why?
