@@ -180,9 +180,29 @@ $$
 Rearranging for $\delta$ shows that maximizing deflection sensitivity for a given volume, weight, or budget yields the same indices as minimizing volume, weight, or cost for $\delta = 1\ \mathrm{in}$. Optimal materials therefore **maximize** the following indices:
 
 
-| Design objective | Material index | Physical meaning |
-| :--- | :---: | :--- |
-| **Minimum material cost** | $M_C = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho C_m}$ | Lowest raw material cost achieving $\delta \ge 1\ \mathrm{in}$ without failing |
+<div style="margin: 24px 0 40px; overflow-x: auto; border: 1px solid rgba(127, 127, 127, 0.4); border-radius: 8px;">
+  <table style="width: 100%; margin: 0; border-collapse: collapse; table-layout: fixed;">
+    <colgroup>
+      <col style="width: 25%;">
+      <col style="width: 32%;">
+      <col style="width: 43%;">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col" style="padding: 12px; text-align: left; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4); background: rgba(127, 127, 127, 0.12);">Design objective</th>
+        <th scope="col" style="padding: 12px; text-align: left; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4); background: rgba(127, 127, 127, 0.12);">Material index</th>
+        <th scope="col" style="padding: 12px; text-align: left; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4); background: rgba(127, 127, 127, 0.12);">Physical meaning</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 12px; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4);"><strong>Minimum material cost</strong></td>
+        <td style="padding: 12px; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4);">$M_C = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho C_m}$</td>
+        <td style="padding: 12px; vertical-align: top; border: 1px solid rgba(127, 127, 127, 0.4);">Lowest raw material cost achieving $\delta \ge 1\ \mathrm{in}$ without failing</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ##### 3. Active Failure Regimes and Granta EduPack Selection
 
