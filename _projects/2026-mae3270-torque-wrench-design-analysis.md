@@ -115,7 +115,7 @@ $$
 \end{aligned}
 $$
 
-The design must **maximize handle-deflection sensitivity**, with $\delta \ge 1\ \mathrm{in}$ at $M = 600\ \mathrm{in\mbox{-}lbf}$, while minimizing cost and weight and satisfying three structural failure constraints:
+The design must **maximize handle deflection**, with $\delta \ge 1\ \mathrm{in}$ at $M = 600\ \mathrm{in\mbox{-}lbf}$, while minimizing cost and weight and satisfying three structural failure constraints:
 
 - **Static strength ($X_o \ge 2$):** $\sigma_{\max} \le \sigma_f/2$, where $\sigma_f$ is the yield strength $\sigma_y$ for ductile materials or the ultimate tensile strength $\sigma_u$ for brittle materials.
 - **Fully reversed fatigue at $10^5$ cycles** $\sigma_{\max} \le \sigma_{\mathrm{fat}}/1.5$.
@@ -143,7 +143,7 @@ $$
 
 ##### 2. Derivation of Material Indices
 
-With handle length $L$ set by ergonomics and cross-section dimensions $(b,h)$ treated as design variables, setting $\sigma_{\max} = \sigma_{\mathrm{allow}}$ at a target deflection $\delta$ allows the geometric variables to be eliminated.
+We can say that for our torque wrench, we can set a constant L and find b and h as a function of L and material properties. This means $(b,h)$ are treated as design variables, setting $\sigma_{\max} = \sigma_{\mathrm{allow}}$ at a target deflection $\delta$ allows us to find b and h.
 
 Taking the ratio $\delta/\sigma_{\max}$ gives the width $h$:
 
@@ -165,6 +165,8 @@ b &= \frac{6 M}{\sigma_{\mathrm{allow}} h^2} \\
      \left(\frac{E^2}{\sigma_{\mathrm{allow}}^3}\right).
 \end{aligned}
 $$
+
+To now include cost as a variable in our material index, we must find a way to relate the physical dimensions of the material to the cost/lb of the material. 
 
 The handle volume is $V = Lbh$, its mass is $m = \rho V$, and its raw material cost is $C = C_m m$, where $C_m$ is the material price per pound. Substituting the design relations separates the functional requirements from the material properties:
 
