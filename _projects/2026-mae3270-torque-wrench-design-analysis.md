@@ -98,9 +98,123 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 
    ![Close-up CAD view of the torque wrench drive with 0.375-inch, 0.4-inch, and 0.1-inch dimensions]({{ "/assets/images/torque-wrench-cad-drive-dimensions.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
 
-2. **Material:** Describe the material and its relevant mechanical properties.
+   My designed torque wrench is very similar to the original design but with minor tweaks to fit into the design criteria. In order to make sure that the end of the torque wrench deflected at least 1in (one of the design criteria), the length of the wrench increased so it would be easier to hit this. Both of the b, and h dimensions also changed. b = 0.6in and h = 0.4in. Again this was to make it easier to hit the design criteria. In order to reduce stress concentrations at the drive, a 0.1in fillet was added and the material around the drive was turned into a circle. This helps with the torsion and shear forces that the drive experiences. 
 
-The chosen material for my designed torque wrench is ADI grade 900 Cast Iron. At first this seems like a suprising choice 
+2. **Material:** The selected material for the designed torque wrench is **ADI 900 austempered ductile iron**. Although this may seem like an unconventional choice, it was selected by comparing raw material cost with resistance to fatigue and fracture. Material indices were derived for both fatigue-versus-cost and fracture-versus-cost objectives.
+
+#### Material Selection and Ashby Index Derivation
+
+##### 1. Problem Translation
+
+The horizontally indicating torque wrench is modeled as a cantilever leaf spring of length $L$, thickness $b$, and width $h$. A lateral handle force $P = M/L$ produces a maximum bending moment of $M = 600\ \mathrm{in\mbox{-}lbf}$ at the drive end. Using Euler–Bernoulli beam theory and the rectangular-section second moment of area, the load-point deflection and maximum normal bending stress are:
+
+$$
+\begin{aligned}
+\delta &= \frac{M L^2}{3 E I}
+       = \frac{4 M L^2}{E b h^3}, \\
+\sigma_{\max} &= \frac{M(h/2)}{I}
+       = \frac{6 M}{b h^2}.
+\end{aligned}
+$$
+
+The design must **maximize handle-deflection sensitivity**, with $\delta \ge 1\ \mathrm{in}$ at $M = 600\ \mathrm{in\mbox{-}lbf}$, while minimizing cost and weight and satisfying three structural failure constraints:
+
+- **Static strength ($X_o \ge 2$):** $\sigma_{\max} \le \sigma_f/2$, where $\sigma_f$ is the yield strength $\sigma_y$ for ductile materials or the ultimate tensile strength $\sigma_u$ for brittle materials.
+- **Fully reversed fatigue at $10^5$ cycles, $R = -1$ ($X_S \ge 1.5$):** $\sigma_{\max} \le \sigma_{\mathrm{fat}}/1.5$.
+- **Fracture from an edge crack of depth $a = 0.04\ \mathrm{in}$ ($X_K \ge 2$, $F = 1.12$):**
+
+  $$
+  \begin{aligned}
+  \sigma_{\max}
+  &\le \frac{K_{IC}}{X_K F \sqrt{\pi a}} \\
+  &\approx \frac{K_{IC}}{0.794\ \mathrm{in}^{1/2}}.
+  \end{aligned}
+  $$
+
+Because all three failure modes bound the same peak bending stress, they combine into a single **governing allowable stress** for each candidate material:
+
+$$
+\sigma_{\mathrm{allow}}
+= \min\left(
+    \frac{\sigma_f}{2},\,
+    \frac{\sigma_{\mathrm{fat}}}{1.5},\,
+    \frac{K_{IC}}{2 F \sqrt{\pi a}}
+\right).
+$$
+
+##### 2. Derivation of Material Indices
+
+With handle length $L$ set by ergonomics and cross-section dimensions $(b,h)$ treated as design variables, setting $\sigma_{\max} = \sigma_{\mathrm{allow}}$ at a target deflection $\delta$ allows the geometric variables to be eliminated.
+
+Taking the ratio $\delta/\sigma_{\max}$ gives the width $h$:
+
+$$
+\begin{aligned}
+\frac{\delta}{\sigma_{\max}}
+&= \frac{2 L^2}{3 E h}, \\
+h &= \frac{2 L^2}{3\delta}
+     \left(\frac{\sigma_{\mathrm{allow}}}{E}\right).
+\end{aligned}
+$$
+
+Substituting $h$ into $\sigma_{\max} = 6M/(b h^2)$ gives the required thickness $b$:
+
+$$
+\begin{aligned}
+b &= \frac{6 M}{\sigma_{\mathrm{allow}} h^2} \\
+  &= \frac{27 M \delta^2}{2 L^4}
+     \left(\frac{E^2}{\sigma_{\mathrm{allow}}^3}\right).
+\end{aligned}
+$$
+
+The handle volume is $V = Lbh$, its mass is $m = \rho V$, and its raw material cost is $C = C_m m$, where $C_m$ is the material price per pound. Substituting the design relations separates the functional requirements from the material properties:
+
+$$
+\begin{aligned}
+V &= \left(\frac{9 M \delta}{L}\right)
+     \left(\frac{E}{\sigma_{\mathrm{allow}}^2}\right), \\
+m &= \left(\frac{9 M \delta}{L}\right)
+     \left(\frac{\rho E}{\sigma_{\mathrm{allow}}^2}\right), \\
+C &= \left(\frac{9 M \delta}{L}\right)
+     \left(\frac{C_m \rho E}{\sigma_{\mathrm{allow}}^2}\right).
+\end{aligned}
+$$
+
+Rearranging for $\delta$ shows that maximizing deflection sensitivity for a given volume, weight, or budget yields the same indices as minimizing volume, weight, or cost for $\delta = 1\ \mathrm{in}$. Optimal materials therefore **maximize** the following indices:
+
+| Design objective | Material index (maximize) | Physical meaning |
+| :--- | :---: | :--- |
+| **Compactness / sensitivity per volume** | $M_V = \dfrac{\sigma_{\mathrm{allow}}^2}{E}$ | Highest safe deflection per unit volume |
+| **Minimum weight** | $M_m = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho}$ | Lightest handle achieving $\delta \ge 1\ \mathrm{in}$ without failing |
+| **Minimum material cost** | $M_C = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho C_m}$ | Lowest raw material cost achieving $\delta \ge 1\ \mathrm{in}$ without failing |
+
+##### 3. Active Failure Regimes and Granta EduPack Selection
+
+Because $\sigma_{\mathrm{allow}}$ is piecewise-defined, equating the fatigue and fracture limits gives the crossover between the two regimes:
+
+$$
+\begin{aligned}
+\frac{K_{IC}}{2 F \sqrt{\pi a}}
+&= \frac{\sigma_{\mathrm{fat}}}{1.5}, \\
+\frac{K_{IC}}{\sigma_{\mathrm{fat}}}
+&\approx 0.53\ \mathrm{in}^{1/2}.
+\end{aligned}
+$$
+
+- **Fracture-governed ($K_{IC}/\sigma_{\mathrm{fat}} < 0.53\ \mathrm{in}^{1/2}$):** The elastic-resilience index reduces to $K_{IC}^2/E$, which is proportional to the critical strain-energy release rate $G_{IC}$. This explains why the M42 tool-steel baseline fails the fracture criterion ($X_K = 1.06$), despite its high static and fatigue margins.
+- **Fatigue-governed ($K_{IC}/\sigma_{\mathrm{fat}} > 0.53\ \mathrm{in}^{1/2}$):** The index reduces to $\sigma_{\mathrm{fat}}^2/E$, favoring materials with high cyclic endurance and lower elastic modulus.
+
+Granta EduPack was used in a two-stage screening and ranking workflow:
+
+1. **Limit stage (qualitative screening):** Candidates were limited to materials marked **Recyclable**, with **Acceptable** or **Excellent** freshwater corrosion resistance and **Average** or better machinability.
+2. **Chart stage (log–log Pareto frontier):** The deflection indices ($\sigma_{\mathrm{fat}}^2/E$ and $K_{IC}^2/E$) were plotted on the $y$-axis against cost per unit volume ($\rho C_m$) and density ($\rho$) on the $x$-axis, using logarithmic scales. Taking logarithms converts the cost index into a straight selection line with slope 1:
+
+   $$
+   \log\left(\frac{\sigma_{\mathrm{allow}}^2}{E}\right)
+   = \log(\rho C_m) + \log(M_C).
+   $$
+
+Sliding this slope-1 selection line toward the upper-left Pareto frontier identified **ADI 900 austempered ductile iron** as a strong, non-dominated candidate. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
 
 
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
