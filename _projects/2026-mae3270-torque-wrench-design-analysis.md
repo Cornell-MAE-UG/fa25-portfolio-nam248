@@ -5,7 +5,7 @@ title: MAE 3270 - Torque Wrench Design and Analysis
 
 ## 5.1 The Baseline Design
 
-![Baseline torque wrench design schematic]({{ "/assets/images/torque-wrench-baseline-schematic.png" | relative_url }}){: style="display: block; margin: 0 auto; width: 100%; max-width: 700px;"}
+![Baseline torque wrench design schematic]({{ "/assets/images/torque-wrench-baseline-schematic.png" | relative_url }}){: style="display: block; margin: 0 auto; width: 100%; max-width: 700px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
 
 The baseline torque wrench handle is modeled as a uniform rectangular cantilever beam of length $L$, thickness $b$, and width $h$, subjected to a rated torque of $M = 600\ \mathrm{in\mbox{-}lbf}$ (equivalent to a lateral force $P = M/L = 37.5\ \mathrm{lbf}$ applied at the load point).
 
@@ -94,9 +94,9 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 
 1. **CAD model:**
 
-   ![Torque wrench CAD model with dimensions: length 20 inches, width 0.6 inches, and thickness 0.4 inches]({{ "/assets/images/torque-wrench-design-cad.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
+   ![Torque wrench CAD model with dimensions: length 20 inches, width 0.6 inches, and thickness 0.4 inches]({{ "/assets/images/torque-wrench-design-cad.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
 
-   ![Close-up CAD view of the torque wrench drive with 0.375-inch, 0.4-inch, and 0.1-inch dimensions]({{ "/assets/images/torque-wrench-cad-drive-dimensions.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
+   ![Close-up CAD view of the torque wrench drive with 0.375-inch, 0.4-inch, and 0.1-inch dimensions]({{ "/assets/images/torque-wrench-cad-drive-dimensions.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
 
    My designed torque wrench is very similar to the original design but with minor tweaks to fit into the design criteria. In order to make sure that the end of the torque wrench deflected at least 1in (one of the design criteria), the length of the wrench increased so it would be easier to hit this. Both of the b, and h dimensions also changed. b = 0.6in and h = 0.4in. Again this was to make it easier to hit the design criteria. In order to reduce stress concentrations at the drive, a 0.1in fillet was added and the material around the drive was turned into a circle. This helps with the torsion and shear forces that the drive experiences. 
 
@@ -194,10 +194,20 @@ Sliding this slope-1 selection line toward the upper-left Pareto frontier identi
 
 ###### Python Script to Validate the Material
 
-{% highlight python %}
-{% include torque_wrench_script.py %}
-{% endhighlight %}
-3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
+<a href="{{ '/assets/downloads/torque_wrench_script.py' | relative_url }}" download>Download the Python validation script</a>
+
+![Python script output validating the selected ADI 900 torque wrench design, including dimensions, deflection, stress, safety factors, weight, and cost]({{ "/assets/images/material-script-results.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
+![Feasible handle design space graph for the ADI 900 torque wrench design]({{ "/assets/images/material-design-space.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
+3. **FEA setup:**
+
+   ![ANSYS boundary conditions showing a displacement constraint at the wrench drive and a 30 lbf force at the handle tip]({{ "/assets/images/fea-boundary-conditions.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
+In Ansys, the setup had simple fixed-free boundary conditions. I set the 3/8in drive to have zero displacement while a point load was added to the end face of the torque wrench with a load magnitude of 30lbf in the x-direction.
+
+
+
 4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
 5. **FEA summary:** Report the maximum normal stress (anywhere) and load-point deflection.
 6. **Practical considerations:** Give the design's weight in pounds and cost in USD; summarize its recyclability, machinability, and corrosion resistance.
