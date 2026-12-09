@@ -190,6 +190,10 @@ Granta EduPack was used in a two-stage screening and ranking workflow:
 1. **Limit stage (qualitative screening):** Candidates were limited to materials marked Recyclable, with Acceptable or Excellent freshwater corrosion resistance and Average or better machinability.
 2. **Chart stage:** The deflection indices ($\sigma_{\mathrm{fat}}^2/E$ and $K_{IC}^2/E$) were plotted on the $y$-axis against cost per unit volume ($\rho C_m$) and density ($\rho$) on the $x$-axis, using logarithmic scales. 
 
+![Granta EduPack fatigue-strength versus density-price chart highlighting ADI 900]({{ "/assets/images/granta-fatigue-cost-adi900.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 1000px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
+![Granta EduPack fatigue-strength versus density-price chart comparing highlighted material candidates]({{ "/assets/images/granta-fatigue-cost-comparison.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 1000px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
 Sliding this slope-1 selection line toward the upper-left identified ADI 900 austempered ductile iron as a good material choice. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
 
 ###### Python Script to Validate the Material
