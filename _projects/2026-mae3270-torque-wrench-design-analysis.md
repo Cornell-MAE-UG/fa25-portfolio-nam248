@@ -230,6 +230,17 @@ This design was optimized for low material cost while meeting the wrench's mecha
 Address each question in a few lines.
 
 1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+
+To refine the design into a marketable product, attention to detail is important. Features such as a ratchet mechanism, an ergonomic handle grip, and replaceable parts could make the wrench more useful and appealing to customers. Because ADI 900 can be cast, components can be produced in large quantities and then machined to their final dimensions. Larger production runs could also reduce the manufacturing cost per wrench.
+
 2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?
+
+To fully design and manufacture this torque wrench, I would need to learn technical standards such as GD&T so I could communicate the design and its tolerances clearly. I would also need to understand casting and post-processing methods. Knowledge of the full manufacturing process would help me develop an accurate cost estimate. I would then need to set an appropriate markup and verify that the wrench interfaces correctly with standard sockets.
+
 3. Beyond Google searches and AI queries, if your job depended on it, how would you acquire the requisite knowledge and skills, and where might you find the information you need?
+
+Besides online resources, experienced professionals with industry knowledge would be valuable sources of information. If I were working for 123 Wrench Making Company, I could ask experienced engineers and machinists for advice on the design. I would also seek hands-on experience throughout the design, manufacturing, and production process.
+
 4. As you consider the above questions, why do you think lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+
+Lifelong learning is essential because it helps engineers learn from mistakes and apply those lessons to future work. Engineers who avoid unfamiliar areas may struggle in dynamic, interdisciplinary roles, which are common in the field. Engineering also requires considering perspectives and constraints beyond a single subject. Throughout my career, I hope to keep learning by taking on challenging projects that push me to build new and interesting things. I also want to work in different engineering contexts and disciplines to broaden my knowledge and skills.
