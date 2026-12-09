@@ -95,7 +95,14 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 1. **CAD model:**
 
    ![Torque wrench CAD model with dimensions: length 20 inches, width 0.6 inches, and thickness 0.4 inches]({{ "/assets/images/torque-wrench-design-cad.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
+
+   ![Close-up CAD view of the torque wrench drive with 0.375-inch, 0.4-inch, and 0.1-inch dimensions]({{ "/assets/images/torque-wrench-cad-drive-dimensions.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
+
 2. **Material:** Describe the material and its relevant mechanical properties.
+
+The chosen material for my designed torque wrench is ADI grade 900 Cast Iron. At first this seems like a suprising choice 
+
+
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
 4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
 5. **FEA summary:** Report the maximum normal stress (anywhere) and load-point deflection.
