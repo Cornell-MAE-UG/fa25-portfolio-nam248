@@ -102,11 +102,9 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 
 2. **Material:** The selected material for the designed torque wrench is **ADI 900 austempered ductile iron**. Although this may seem like an unconventional choice, it was selected by comparing raw material cost with resistance to fatigue and fracture. Material indices were derived for both fatigue-versus-cost and fracture-versus-cost objectives.
 
-#### Material Selection and Ashby Index Derivation
+#### Material Selection and Material Indicies
 
-##### 1. Problem Translation
-
-The horizontally indicating torque wrench is modeled as a cantilever leaf spring of length $L$, thickness $b$, and width $h$. A lateral handle force $P = M/L$ produces a maximum bending moment of $M = 600\ \mathrm{in\mbox{-}lbf}$ at the drive end. Using Euler–Bernoulli beam theory and the rectangular-section second moment of area, the load-point deflection and maximum normal bending stress are:
+The torque wrench is modeled as a cantilevered beam of length $L$, thickness $b$, and width $h$. A lateral handle force $P = M/L$ produces a maximum bending moment of $M = 600\ \mathrm{in\mbox{-}lbf}$ at the drive end. Using beam theory and the rectangular-section moment of area, the load-point deflection and maximum normal bending stress are:
 
 $$
 \begin{aligned}
@@ -120,7 +118,8 @@ $$
 The design must **maximize handle-deflection sensitivity**, with $\delta \ge 1\ \mathrm{in}$ at $M = 600\ \mathrm{in\mbox{-}lbf}$, while minimizing cost and weight and satisfying three structural failure constraints:
 
 - **Static strength ($X_o \ge 2$):** $\sigma_{\max} \le \sigma_f/2$, where $\sigma_f$ is the yield strength $\sigma_y$ for ductile materials or the ultimate tensile strength $\sigma_u$ for brittle materials.
-- **Fully reversed fatigue at $10^5$ cycles, $R = -1$ ($X_S \ge 1.5$):** $\sigma_{\max} \le \sigma_{\mathrm{fat}}/1.5$.
+- **Fully reversed fatigue at $10^5$ cycles** $\sigma_{\max} \le \sigma_{\mathrm{fat}}/1.5$.
+
 - **Fracture from an edge crack of depth $a = 0.04\ \mathrm{in}$ ($X_K \ge 2$, $F = 1.12$):**
 
   $$
@@ -131,15 +130,15 @@ The design must **maximize handle-deflection sensitivity**, with $\delta \ge 1\ 
   \end{aligned}
   $$
 
-Because all three failure modes bound the same peak bending stress, they combine into a single **governing allowable stress** for each candidate material:
+Because all three failure modes bound the same peak bending stress, we can write three bounding equations for each failure mode:
 
 $$
 \sigma_{\mathrm{allow}}
-= \min\left(
+= 
     \frac{\sigma_f}{2},\,
     \frac{\sigma_{\mathrm{fat}}}{1.5},\,
     \frac{K_{IC}}{2 F \sqrt{\pi a}}
-\right).
+.
 $$
 
 ##### 2. Derivation of Material Indices
