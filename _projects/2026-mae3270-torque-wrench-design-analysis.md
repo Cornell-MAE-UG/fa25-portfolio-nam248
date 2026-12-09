@@ -190,7 +190,7 @@ Granta EduPack was used in a two-stage screening and ranking workflow:
 1. **Limit stage (qualitative screening):** Candidates were limited to materials marked Recyclable, with Acceptable or Excellent freshwater corrosion resistance and Average or better machinability.
 2. **Chart stage:** The deflection indices ($\sigma_{\mathrm{fat}}^2/E$ and $K_{IC}^2/E$) were plotted on the $y$-axis against cost per unit volume ($\rho C_m$) and density ($\rho$) on the $x$-axis, using logarithmic scales. 
 
-Sliding this slope-1 selection line toward the upper-left Pareto frontier identified ADI 900 austempered ductile iron as a strong, non-dominated candidate. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
+Sliding this slope-1 selection line toward the upper-left identified ADI 900 austempered ductile iron as a good material choice. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
 
 ###### Python Script to Validate the Material
 
@@ -206,10 +206,16 @@ Sliding this slope-1 selection line toward the upper-left Pareto frontier identi
 
 In Ansys, the setup had simple fixed-free boundary conditions. I set the 3/8in drive to have zero displacement while a point load was added to the end face of the torque wrench with a load magnitude of 30lbf in the x-direction.
 
+4. **Stress contour:**
 
+   ![ANSYS normal stress contour for the ADI 900 torque wrench design]({{ "/assets/images/adi900-stress-contour.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
 
-4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
+   ![ANSYS total deformation contour for the ADI 900 torque wrench design]({{ "/assets/images/adi900-total-deformation.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px; padding: 8px; border: 2px solid #d0d0d0; border-radius: 8px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); box-sizing: border-box;"}
+
 5. **FEA summary:** Report the maximum normal stress (anywhere) and load-point deflection.
+
+The maximum normal stress 
+
 6. **Practical considerations:** Give the design's weight in pounds and cost in USD; summarize its recyclability, machinability, and corrosion resistance.
 
 ### 5.2.2 Reflection
