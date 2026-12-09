@@ -179,9 +179,10 @@ $$
 
 Rearranging for $\delta$ shows that maximizing deflection sensitivity for a given volume, weight, or budget yields the same indices as minimizing volume, weight, or cost for $\delta = 1\ \mathrm{in}$. Optimal materials therefore **maximize** the following indices:
 
-| Design objective | Material index (maximize) | Physical meaning |
+
 | :--- | :---: | :--- |
 | **Minimum material cost** | $M_C = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho C_m}$ | Lowest raw material cost achieving $\delta \ge 1\ \mathrm{in}$ without failing |
+$$ $$
 
 ##### 3. Active Failure Regimes and Granta EduPack Selection
 
