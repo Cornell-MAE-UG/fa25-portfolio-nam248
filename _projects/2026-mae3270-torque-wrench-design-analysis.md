@@ -172,10 +172,6 @@ The handle volume is $V = Lbh$, its mass is $m = \rho V$, and its raw material c
 
 $$
 \begin{aligned}
-V &= \left(\frac{9 M \delta}{L}\right)
-     \left(\frac{E}{\sigma_{\mathrm{allow}}^2}\right), \\
-m &= \left(\frac{9 M \delta}{L}\right)
-     \left(\frac{\rho E}{\sigma_{\mathrm{allow}}^2}\right), \\
 C &= \left(\frac{9 M \delta}{L}\right)
      \left(\frac{C_m \rho E}{\sigma_{\mathrm{allow}}^2}\right).
 \end{aligned}
@@ -185,37 +181,16 @@ Rearranging for $\delta$ shows that maximizing deflection sensitivity for a give
 
 | Design objective | Material index (maximize) | Physical meaning |
 | :--- | :---: | :--- |
-| **Compactness / sensitivity per volume** | $M_V = \dfrac{\sigma_{\mathrm{allow}}^2}{E}$ | Highest safe deflection per unit volume |
-| **Minimum weight** | $M_m = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho}$ | Lightest handle achieving $\delta \ge 1\ \mathrm{in}$ without failing |
 | **Minimum material cost** | $M_C = \dfrac{\sigma_{\mathrm{allow}}^2}{E\rho C_m}$ | Lowest raw material cost achieving $\delta \ge 1\ \mathrm{in}$ without failing |
 
 ##### 3. Active Failure Regimes and Granta EduPack Selection
 
-Because $\sigma_{\mathrm{allow}}$ is piecewise-defined, equating the fatigue and fracture limits gives the crossover between the two regimes:
-
-$$
-\begin{aligned}
-\frac{K_{IC}}{2 F \sqrt{\pi a}}
-&= \frac{\sigma_{\mathrm{fat}}}{1.5}, \\
-\frac{K_{IC}}{\sigma_{\mathrm{fat}}}
-&\approx 0.53\ \mathrm{in}^{1/2}.
-\end{aligned}
-$$
-
-- **Fracture-governed ($K_{IC}/\sigma_{\mathrm{fat}} < 0.53\ \mathrm{in}^{1/2}$):** The elastic-resilience index reduces to $K_{IC}^2/E$, which is proportional to the critical strain-energy release rate $G_{IC}$. This explains why the M42 tool-steel baseline fails the fracture criterion ($X_K = 1.06$), despite its high static and fatigue margins.
-- **Fatigue-governed ($K_{IC}/\sigma_{\mathrm{fat}} > 0.53\ \mathrm{in}^{1/2}$):** The index reduces to $\sigma_{\mathrm{fat}}^2/E$, favoring materials with high cyclic endurance and lower elastic modulus.
-
 Granta EduPack was used in a two-stage screening and ranking workflow:
 
-1. **Limit stage (qualitative screening):** Candidates were limited to materials marked **Recyclable**, with **Acceptable** or **Excellent** freshwater corrosion resistance and **Average** or better machinability.
-2. **Chart stage (log–log Pareto frontier):** The deflection indices ($\sigma_{\mathrm{fat}}^2/E$ and $K_{IC}^2/E$) were plotted on the $y$-axis against cost per unit volume ($\rho C_m$) and density ($\rho$) on the $x$-axis, using logarithmic scales. Taking logarithms converts the cost index into a straight selection line with slope 1:
+1. **Limit stage (qualitative screening):** Candidates were limited to materials marked Recyclable, with Acceptable or Excellent freshwater corrosion resistance and Average or better machinability.
+2. **Chart stage:** The deflection indices ($\sigma_{\mathrm{fat}}^2/E$ and $K_{IC}^2/E$) were plotted on the $y$-axis against cost per unit volume ($\rho C_m$) and density ($\rho$) on the $x$-axis, using logarithmic scales. 
 
-   $$
-   \log\left(\frac{\sigma_{\mathrm{allow}}^2}{E}\right)
-   = \log(\rho C_m) + \log(M_C).
-   $$
-
-Sliding this slope-1 selection line toward the upper-left Pareto frontier identified **ADI 900 austempered ductile iron** as a strong, non-dominated candidate. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
+Sliding this slope-1 selection line toward the upper-left Pareto frontier identified ADI 900 austempered ductile iron as a strong, non-dominated candidate. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
 
 
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
