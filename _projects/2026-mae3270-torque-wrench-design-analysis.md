@@ -197,7 +197,6 @@ Sliding this slope-1 selection line toward the upper-left Pareto frontier identi
 {% highlight python %}
 {% include torque_wrench_script.py %}
 {% endhighlight %}
-
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
 4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
 5. **FEA summary:** Report the maximum normal stress (anywhere) and load-point deflection.
