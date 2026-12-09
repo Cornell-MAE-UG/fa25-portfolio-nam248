@@ -100,7 +100,7 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 
    My designed torque wrench is very similar to the original design but with minor tweaks to fit into the design criteria. In order to make sure that the end of the torque wrench deflected at least 1in (one of the design criteria), the length of the wrench increased so it would be easier to hit this. Both of the b, and h dimensions also changed. b = 0.6in and h = 0.4in. Again this was to make it easier to hit the design criteria. In order to reduce stress concentrations at the drive, a 0.1in fillet was added and the material around the drive was turned into a circle. This helps with the torsion and shear forces that the drive experiences. 
 
-2. **Material:** The selected material for the designed torque wrench is **ADI 900 austempered ductile iron**. Although this may seem like an unconventional choice, it was selected by comparing raw material cost with resistance to fatigue and fracture. Material indices were derived for both fatigue-versus-cost and fracture-versus-cost objectives.
+2. **Material:** The selected material for the designed torque wrench is **ADI 900 Austempered Ductile Cast Iron**. Although this may seem like an unconventional choice, it was selected by comparing raw material cost with resistance to fatigue and fracture. Material indices were derived for both fatigue-versus-cost and fracture-versus-cost objectives.
 
 #### Material Selection and Material Indicies
 
@@ -192,6 +192,11 @@ Granta EduPack was used in a two-stage screening and ranking workflow:
 
 Sliding this slope-1 selection line toward the upper-left Pareto frontier identified ADI 900 austempered ductile iron as a strong, non-dominated candidate. It combines a lower elastic modulus than steel with high fracture toughness and fatigue strength, along with low raw material cost.
 
+###### Python Script to Validate the Material
+
+{% highlight python %}
+{% include torque_wrench_script.py %}
+{% endhighlight %}
 
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
 4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
