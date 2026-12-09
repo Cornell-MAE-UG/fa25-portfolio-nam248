@@ -214,9 +214,11 @@ In Ansys, the setup had simple fixed-free boundary conditions. I set the 3/8in d
 
 5. **FEA summary:** Report the maximum normal stress (anywhere) and load-point deflection.
 
-The maximum normal stress 
+The maximum normal stress, ignoring the stress concentration at the drive, was found located extremely close to the clamped end of the torque wrench which is expected. This value is cited as 36246Psi which validates the python script's value of 37500Psi using beam theory. The deflection in ANSYS is also very close to the calculated value in the python script. This value came out to be 1.072in while in the script this value was calculated to be 1.059in. 
 
 6. **Practical considerations:** Give the design's weight in pounds and cost in USD; summarize its recyclability, machinability, and corrosion resistance.
+
+This design heavility optimized the cost while considering the mechanical criteria of the wrench. From a pure material cost standpoint, 
 
 ### 5.2.2 Reflection
 
