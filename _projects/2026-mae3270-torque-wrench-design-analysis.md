@@ -88,7 +88,7 @@ The hand calculation gives a maximum normal stress of $35{,}556\ \mathrm{psi}$, 
 
 The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, while ANSYS reports a maximum total deflection of $0.4667\ \mathrm{in}$. The FEA result is about 11% higher. This difference may come from the idealized beam assumptions and the details of the model's geometry, boundary conditions, and mesh. A mesh-convergence study would help determine whether the FEA result is sufficiently resolved.
 
-## 5.2 Your Design
+## 5.2 My Design
 
 ### 5.2.1 Results
 
