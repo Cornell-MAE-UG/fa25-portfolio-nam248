@@ -92,7 +92,9 @@ The hand calculation predicts a load-point deflection of $0.421\ \mathrm{in}$, w
 
 ### 5.2.1 Results
 
-1. **CAD model:** Add images of the model showing all key dimensions.
+1. **CAD model:**
+
+   ![Torque wrench CAD model with dimensions: length 20 inches, width 0.6 inches, and thickness 0.4 inches]({{ "/assets/images/torque-wrench-design-cad.png" | relative_url }}){: style="display: block; margin: 16px auto; width: 100%; max-width: 800px;"}
 2. **Material:** Describe the material and its relevant mechanical properties.
 3. **FEA setup:** Add a diagram showing how loads and boundary conditions were applied to the model.
 4. **Stress contour:** Add the FEA contour plot of maximum normal stress.
