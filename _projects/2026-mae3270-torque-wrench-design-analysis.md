@@ -223,7 +223,7 @@ Excluding the stress concentration at the drive, the maximum normal stress occur
 
 6. **Practical considerations:** Give the design's weight in pounds and cost in USD; summarize its recyclability, machinability, and corrosion resistance.
 
-This design was optimized for low material cost while meeting the wrench's mechanical criteria. The raw material cost is only $\$0.25$; however, this estimate does not include machining time or processing costs. The wrench weighs $1.23\ \mathrm{lb}$, which is typical for a wrench of this size. According to the Granta Material Selector, ADI 900 cast iron has acceptable corrosion resistance in freshwater and limited suitability for saltwater. ADI 900 is primarily produced by casting, but it can also be machined; its listed machining speed is 39 SFM. It is also recyclable because it can be melted down and reused.
+This design was optimized for low material cost while meeting the wrench's mechanical criteria. The estimated raw material cost is **USD 0.25**; however, this estimate does not include machining time or processing costs. The wrench weighs **1.23 lb**, which is typical for a wrench of this size. According to the Granta Material Selector, ADI 900 cast iron has acceptable corrosion resistance in freshwater and limited suitability for saltwater. ADI 900 is primarily produced by casting, but it can also be machined; its listed machining speed is 39 SFM. It is also recyclable because it can be melted down and reused.
 
 ### 5.2.2 Reflection
 
